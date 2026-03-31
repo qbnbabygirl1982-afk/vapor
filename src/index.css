@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --bg: #050505;
+  --primary: #ff00ff;
+  --bc: 5, 5, 5;
+  --cb: 255, 255, 255;
+  --button-bg: #1a1a1a;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: var(--bg);
+  overflow: hidden;
+  position: relative;
+  color: white;
+}
+
+.vapor-text span {
+  color: var(--primary);
+  text-shadow: 0 0 20px rgba(255, 0, 255, 0.5);
+}
+
+.seconds-fade {
+  opacity: 0.5;
+}
+
+.footer-tooltip {
+  @apply absolute bottom-full left-1/2 -translate-x-1/2 mb-2 px-3 py-1.5 bg-white/10 backdrop-blur-md text-white text-sm rounded-lg opacity-0 pointer-events-none transition-all duration-200 border border-white/5 whitespace-nowrap;
+}
+
+.group:hover .footer-tooltip {
+  @apply opacity-100 -translate-y-1;
+}
